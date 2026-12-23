@@ -2,6 +2,9 @@
 
 # SnowRoll · SNOWROLL
 
+> **Available on the SDGOODS Open Platform · [sdgoods.ai](https://sdgoods.ai)** — search for **滚雪球**
+> and tap Install to get the app without building. Current release: **v1.0.0**
+
 A **2.5D motion-controlled snowball dodging game** for the SDGOODS 360×360 round-screen badge
 (ESP32-S3 + ST77916 + LVGL 8.3.11). Tilt the device to steer left and right, pitch it to jump,
 dodge logs and oncoming snowballs, and roll through 5 levels to a "Merry Christmas" finale.
@@ -9,6 +12,20 @@ dodge logs and oncoming snowballs, and roll through 5 levels to a "Merry Christm
 | Title | Playing | Level clear | All clear |
 |---|---|---|---|
 | ![title](docs/screenshots/snowroll_1_title.jpg) | ![play](docs/screenshots/snowroll_2_play.jpg) | ![clear](docs/screenshots/snowroll_3_clear.jpg) | ![win](docs/screenshots/snowroll_4_win.jpg) |
+
+## Install
+
+**Published on the SDGOODS Open Platform: [https://sdgoods.ai](https://sdgoods.ai)**
+
+Open the platform → search the app store for **滚雪球** → tap Install. The platform writes the app
+package to your device and supplies the boot layer automatically — no local build or cable needed.
+After installation, open it from the launcher.
+
+- Current release: **v1.0.0** (the `app.bin` in `release/` is the platform build)
+- Hardware: SDGOODS 360×360 badge (ESP32-S3-R8, 16 MB flash + 8 MB PSRAM, round LCD)
+- Package: a single `app.bin`, about **1.63 MiB**, fully offline
+
+> Want to modify the code? See "Build / flash" below.
 
 ## Gameplay
 

@@ -2,12 +2,28 @@
 
 [![lang](https://img.shields.io/badge/lang-中文-red)](README.md) [![English](https://img.shields.io/badge/lang-English-blue)](README_EN.md)
 
+> **已上架谷仓开放平台 · [sdgoods.ai](https://sdgoods.ai)** —— 搜索「**滚雪球**」，点安装即可体验，无需编译。
+> 当前版本 **v1.0.0**
+
 谷仓次元屏（ESP32-S3 / 360×360 圆屏 / LVGL 8.3.11）上的 **2.5D 体感滚雪球躲避游戏**。
 倾斜机身左右横移、俯仰机身起跳，躲开木桩与迎面雪球，滚过 5 个关卡迎接「圣诞快乐」。
 
 | 标题 | 游戏中 | 过关 | 全部通关 |
 |---|---|---|---|
 | ![title](docs/screenshots/snowroll_1_title.jpg) | ![play](docs/screenshots/snowroll_2_play.jpg) | ![clear](docs/screenshots/snowroll_3_clear.jpg) | ![win](docs/screenshots/snowroll_4_win.jpg) |
+
+## 安装
+
+**已在谷仓开放平台上架：[https://sdgoods.ai](https://sdgoods.ai)**
+
+打开平台 → 应用市场搜索「**滚雪球**」→ 点安装。平台会把应用包写到设备并自动补齐引导层，
+不需要自己编译、也不用接线；装好后从启动器进入即可。
+
+- 当前版本：**v1.0.0**（`release/` 中的 `app.bin` 即平台发布版本）
+- 适用硬件：谷仓次元屏（ESP32-S3-R8，16MB flash + 8MB PSRAM，360×360 圆屏）
+- 包体：单个 `app.bin`，约 **1.63 MiB**，完全离线运行
+
+> 想改代码自己编译 → 见下方「构建 / 烧录」。
 
 ## 玩法
 
