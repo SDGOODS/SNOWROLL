@@ -1,0 +1,14 @@
+/* SNOWROLL 控制中心功能开关（SNOWROLL 自用裁剪版：无网络、无语言、无配对、无调试电池页） */
+#ifndef SDGOODS_CC_FEATURES_H
+#define SDGOODS_CC_FEATURES_H
+
+#define SDGOODS_CC_AUDIO 1
+#define SDGOODS_CC_BRIGHTNESS 1
+#define SDGOODS_CC_DATA 1
+#define SDGOODS_CC_NETWORK 0
+#define SDGOODS_CC_DEVICE 0
+#define SDGOODS_CC_LANGUAGE 0
+#define SDGOODS_CC_BATTERY 0
+#define SDGOODS_CC_CLOCK 0
+#define SDGOODS_CC_PROFILE_FULL 1
+#endif
